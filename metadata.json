@@ -1,0 +1,5 @@
+{
+  "name": "VB music player",
+  "description": "A floating, draggable music control button with a shutter-style design that hovers over your content.",
+  "requestFramePermissions": []
+}
